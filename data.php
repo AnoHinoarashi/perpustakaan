@@ -1,5 +1,7 @@
 <?php
+session_start();
 require_once 'koneksi.php';
+require_once 'auth.php';
 $sql = "SELECT * FROM anggota order by id desc";
 $hasil = mysqli_query($koneksi, $sql);
 //echo mysqli_num_rows($hasil) . '<br>';
@@ -22,6 +24,7 @@ $jumlah = mysqli_num_rows($hasil);
     </style>
 </head>
 <body>
+    <h2>Data Anggota </h2>
    <table border="1" cellpadding="10" cellspacing="0">
         <tr>
             <th>No</th>
@@ -51,6 +54,11 @@ $jumlah = mysqli_num_rows($hasil);
     </tr>
         <?php } ?>
     </table><br>
-    <a href="form_anggota.php">kembali ke form</a>
+    <a href="form_anggota.php">Tambah anggota</a>
+    <form action="logout.php" method="post" style="display: inline;">
+        <onsubmit="return confirm('yakin ingin logout?');">
+            <button type="submit">Logout</button>
+        </onsubmit>
+    </form>
 </body>
 </html>
