@@ -1,4 +1,5 @@
 <?php
+session_start();
 require_once 'koneksi.php';
 $username = trim($_POST['username'] ?? '');
 $password = $_POST['password'] ?? '';
