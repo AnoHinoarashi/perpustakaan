@@ -1,7 +1,5 @@
 <?php
-<h2>
-    Wellcome, echo htmlspecialchars($_SESSION['nama_lengkap']); to the Anggota Management System
-</h2>
+echo $_SESSION['nama_lengkap'] ?? '';
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }

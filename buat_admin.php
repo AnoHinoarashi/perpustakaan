@@ -1,9 +1,9 @@
 <?php
 require_once 'koneksi.php';
 
-$username = "admin";
-$password = "admin123";
-$nama_lengkap = "Administrator";
+$username = "Ano";
+$password = "Ano123";
+$nama_lengkap = "AnoHinoarashi";
 
 $hash = password_hash($password, PASSWORD_DEFAULT);
 $sql = "INSERT INTO user (username, password, nama_lengkap) VALUES (?, ?, ?)";
